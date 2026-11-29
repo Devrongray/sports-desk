@@ -1,6 +1,6 @@
-# Desk scan 2026-11-29T03:10:14+00:00
+# Desk scan 2026-11-29T04:22:32+00:00
 
-Universe: 558 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'wide': 237, 'tight': 164, 'unquoted': 155, 'none': 2}.
+Universe: 644 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'wide': 315, 'tight': 173, 'unquoted': 154, 'none': 2}.
 
 ## Actions inside the posting window
 
@@ -13,22 +13,22 @@ None.
 ## Passed inside the window: 0
 
 
-## No Pinnacle reference yet: 558 contracts
+## No Pinnacle reference yet: 644 contracts
 
 | sport | quote state | n |
 |---|---|---|
-| cs2 | tight | 14 |
-| cs2 | unquoted | 26 |
-| cs2 | wide | 24 |
-| nba | tight | 26 |
-| nba | unquoted | 97 |
-| nba | wide | 87 |
+| cs2 | tight | 20 |
+| cs2 | unquoted | 25 |
+| cs2 | wide | 19 |
+| nba | tight | 30 |
+| nba | unquoted | 126 |
+| nba | wide | 135 |
 | ncaab | none | 2 |
-| ncaab | tight | 79 |
-| ncaab | unquoted | 32 |
-| ncaab | wide | 59 |
-| nfl | tight | 30 |
-| nfl | wide | 40 |
+| ncaab | tight | 77 |
+| ncaab | unquoted | 3 |
+| ncaab | wide | 95 |
+| nfl | tight | 31 |
+| nfl | wide | 39 |
 | nhl | tight | 15 |
 | nhl | wide | 27 |
 
