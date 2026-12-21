@@ -1,6 +1,6 @@
-# Desk scan 2026-12-21T09:58:44+00:00
+# Desk scan 2026-12-21T22:50:59+00:00
 
-Universe: 524 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'wide': 259, 'tight': 236, 'unquoted': 16, 'none': 13}.
+Universe: 1021 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'tight': 502, 'wide': 445, 'unquoted': 56, 'none': 18}.
 
 ## Actions inside the posting window
 
@@ -13,22 +13,22 @@ None.
 ## Passed inside the window: 0
 
 
-## No Pinnacle reference yet: 524 contracts
+## No Pinnacle reference yet: 1021 contracts
 
 | sport | quote state | n |
 |---|---|---|
-| cs2 | tight | 7 |
-| cs2 | unquoted | 6 |
-| cs2 | wide | 2 |
-| nba | tight | 51 |
-| nba | wide | 159 |
-| ncaab | none | 13 |
-| ncaab | tight | 100 |
-| ncaab | unquoted | 10 |
-| ncaab | wide | 64 |
-| nfl | tight | 6 |
-| nfl | wide | 1 |
-| nhl | tight | 72 |
-| nhl | wide | 33 |
+| cs2 | tight | 2 |
+| cs2 | unquoted | 9 |
+| cs2 | wide | 5 |
+| nba | tight | 224 |
+| nba | unquoted | 39 |
+| nba | wide | 126 |
+| ncaab | none | 18 |
+| ncaab | tight | 156 |
+| ncaab | wide | 120 |
+| nfl | tight | 7 |
+| nhl | tight | 113 |
+| nhl | unquoted | 8 |
+| nhl | wide | 194 |
 
 Rules: PREREGISTRATION.md. Edges in probability points per $1 contract; maker pays no fee; taker fee 0.0695·p(1−p).
