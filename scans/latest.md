@@ -1,6 +1,6 @@
-# Desk scan 2026-12-24T11:07:43+00:00
+# Desk scan 2026-12-24T21:01:26+00:00
 
-Universe: 30 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'tight': 18, 'wide': 12}.
+Universe: 183 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'wide': 125, 'tight': 58}.
 
 ## Actions inside the posting window
 
@@ -13,12 +13,13 @@ None.
 ## Passed inside the window: 0
 
 
-## No Pinnacle reference yet: 30 contracts
+## No Pinnacle reference yet: 183 contracts
 
 | sport | quote state | n |
 |---|---|---|
-| nba | tight | 9 |
-| nfl | tight | 9 |
-| nfl | wide | 12 |
+| nba | tight | 44 |
+| nba | wide | 111 |
+| nfl | tight | 14 |
+| nfl | wide | 14 |
 
 Rules: PREREGISTRATION.md. Edges in probability points per $1 contract; maker pays no fee; taker fee 0.0695·p(1−p).
