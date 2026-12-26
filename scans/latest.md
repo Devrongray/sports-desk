@@ -1,6 +1,6 @@
-# Desk scan 2026-12-26T01:29:30+00:00
+# Desk scan 2026-12-26T03:41:44+00:00
 
-Universe: 436 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'wide': 334, 'tight': 79, 'none': 16, 'unquoted': 7}.
+Universe: 403 upcoming main-line contracts; 0 events matched to Pinnacle; 0 contracts with a reference; 0 live actions. Quote states: {'wide': 327, 'tight': 72, 'none': 2, 'unquoted': 2}.
 
 ## Actions inside the posting window
 
@@ -13,21 +13,19 @@ None.
 ## Passed inside the window: 0
 
 
-## No Pinnacle reference yet: 436 contracts
+## No Pinnacle reference yet: 403 contracts
 
 | sport | quote state | n |
 |---|---|---|
-| cs2 | tight | 2 |
+| cs2 | tight | 3 |
 | cs2 | unquoted | 2 |
-| cs2 | wide | 2 |
-| nba | none | 16 |
-| nba | tight | 26 |
-| nba | unquoted | 1 |
-| nba | wide | 142 |
-| nfl | tight | 7 |
-| nfl | wide | 7 |
-| nhl | tight | 44 |
-| nhl | unquoted | 4 |
-| nhl | wide | 183 |
+| cs2 | wide | 1 |
+| nba | none | 2 |
+| nba | tight | 17 |
+| nba | wide | 133 |
+| nfl | tight | 6 |
+| nfl | wide | 8 |
+| nhl | tight | 46 |
+| nhl | wide | 185 |
 
 Rules: PREREGISTRATION.md. Edges in probability points per $1 contract; maker pays no fee; taker fee 0.0695·p(1−p).
